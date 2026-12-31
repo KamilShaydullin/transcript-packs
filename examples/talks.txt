@@ -1,0 +1,4 @@
+# one link per line, optionally followed by | and a title
+https://www.youtube.com/watch?v=jNQXAC9IVRw | Me at the zoo
+https://www.youtube.com/watch?v=arj7oStGLkU | Tim Urban: Inside the mind of a master procrastinator
+https://www.youtube.com/watch?v=eIho2S0ZahI | Julian Treasure: How to speak so that people want to listen
