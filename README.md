@@ -2,7 +2,7 @@
 
 Turn a list of videos into a few readable Markdown files of timestamped transcripts.
 
-[Powered by Supadata](https://supadata.ai)
+<a href="https://supadata.ai/r/50KDPRBN" rel="sponsored" target="_blank"><img src="https://supadata.ai/badge/powered-by-supadata-light.svg" alt="Powered by Supadata" width="232" height="54" /></a>
 
 Short videos make for tiny transcripts. Fifty of them are fifty files nobody opens, and fifty separate prompts if you
 want a language model to read them. This tool joins them into packs of a size you choose. Every video keeps its title
