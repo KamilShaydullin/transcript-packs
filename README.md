@@ -1,3 +1,5 @@
+<a href="https://supadata.ai/r/50KDPRBN" rel="sponsored"><img src="assets/banner.svg" alt="Get your free Supadata API key (referral link)" width="100%"></a>
+
 # transcript-packs
 
 Turn a list of videos into a few readable Markdown files of timestamped transcripts.
@@ -24,7 +26,7 @@ Python 3.10 or newer.
 pip install -r requirements.txt
 ```
 
-Get a key at [supadata.ai](https://supadata.ai) and set it:
+Get a key at [supadata.ai](https://supadata.ai/r/50KDPRBN) (referral link) and set it:
 
 ```
 export SUPADATA_API_KEY=your_key        # macOS, Linux

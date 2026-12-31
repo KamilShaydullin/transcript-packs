@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" role="img" aria-label="Get your free Supadata API key. Referral link.">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#111a2e"/><stop offset="1" stop-color="#1d3a5f"/></linearGradient>
+    <linearGradient id="btn" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ffb347"/><stop offset="1" stop-color="#ff8a3d"/></linearGradient>
+  </defs>
+  <rect width="1200" height="260" rx="20" fill="url(#bg)"/>
+  <g font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+    <text x="56" y="98" font-size="44" font-weight="700" fill="#ffffff">Video links in, readable files out</text>
+    <text x="56" y="142" font-size="23" fill="#b9c8dc">Transcripts by Supadata. The free plan has 100 credits a month.</text>
+    <rect x="56" y="172" width="290" height="54" rx="27" fill="url(#btn)"/>
+    <text x="201" y="207" font-size="22" font-weight="700" fill="#1a1a1a" text-anchor="middle">Get your free API key</text>
+    <text x="366" y="206" font-size="17" fill="#8fa3bd">referral link</text>
+  </g>
+  <g transform="translate(850 48)">
+    <g fill="#2b4d78"><rect x="0" y="0" width="96" height="46" rx="8"/><rect x="0" y="59" width="96" height="46" rx="8"/><rect x="0" y="118" width="96" height="46" rx="8"/></g>
+    <g fill="#ffffff"><path d="M40 13l20 10-20 10z"/><path d="M40 72l20 10-20 10z"/><path d="M40 131l20 10-20 10z"/></g>
+    <path d="M114 82h36m-12-11l12 11-12 11" fill="none" stroke="#ffb347" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="170" y="0" width="126" height="164" rx="10" fill="#ffffff"/>
+    <g fill="#ff8a3d"><rect x="186" y="22" width="22" height="8" rx="4"/><rect x="186" y="68" width="22" height="8" rx="4"/><rect x="186" y="114" width="22" height="8" rx="4"/></g>
+    <g fill="#c3cedb"><rect x="216" y="22" width="64" height="8" rx="4"/><rect x="186" y="38" width="94" height="8" rx="4"/><rect x="216" y="68" width="64" height="8" rx="4"/><rect x="186" y="84" width="94" height="8" rx="4"/><rect x="216" y="114" width="64" height="8" rx="4"/><rect x="186" y="130" width="70" height="8" rx="4"/></g>
+  </g>
+</svg>
